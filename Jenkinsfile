@@ -15,7 +15,7 @@ pipeline {
 
         stage('2. Application Build & Test') {
             steps {
-               'C:\\Users\\student\\AppData\\Local\\Programs\\Python\Python313\\python.exe'
+               'C:\\Users\\student\\AppData\\Local\\Programs\\Python\\Python313\\python.exe'
             }
         }
 
